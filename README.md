@@ -6,7 +6,7 @@ This repository is the official project repository for our **NeurIPS 2026** pape
 
 <!-- TODO (lead author): Add a concise, paper-accurate introduction to MPD here after the manuscript revision. -->
 
-**Project materials:** Camera-ready paper *(in preparation)* · Poster *(in preparation)*
+**Project materials:** [Paper (openreview)](https://openreview.net/forum?id=wA8X8awGkg) · Poster *(in preparation)*
 
 ## News
 
@@ -20,14 +20,15 @@ This repository is the official project repository for our **NeurIPS 2026** pape
 
 The camera-ready paper and official publication details will be linked here when available.
 
-If you find MPD useful in your research, please cite our paper. The following BibTeX entry is **provisional** and will be updated with the final proceedings:
+If you find MPD useful in your research, please cite our paper. The following BibTeX entry is **provisional** openreview version and will be updated with the final proceedings:
 
 ```bibtex
 @inproceedings{qin2026mpd,
-  title     = {Mutual Predictability Decomposition: Learning Interpretable Cross-Set Structure via Bi-Directional Prediction},
-  author    = {Qin, Zixi and Zhuo, Yuanhao and Li, Wanqing and Su, Guoxin},
-  booktitle = {Advances in Neural Information Processing Systems},
-  year      = {2026}
+  title={Mutual Predictability Decomposition: Learning Interpretable Cross-Set Structure via Bi-Directional Prediction},
+  author={Zixi Qin and Yuanhao Zhuo and Wanqing Li and Guoxin Su},
+  booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+  year={2026},
+  url={https://openreview.net/forum?id=wA8X8awGkg}
 }
 ```
 
