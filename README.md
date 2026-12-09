@@ -4,9 +4,13 @@ This repository is the official project repository for our **NeurIPS 2026** pape
 
 **Mutual Predictability Decomposition: Learning Interpretable Cross-Set Structure via Bi-Directional Prediction**
 
-<!-- TODO (lead author): Add a concise, paper-accurate introduction to MPD here after the manuscript revision. -->
+In healthcare, patients often undergo multiple assessments that measure different aspects of their health, such as cognitive abilities and daily functioning. Although these assessments may contain related information, understanding their relationships remains challenging. An important question is whether results from one assessment can be predicted using another, and which measurements make such predictions possible.
 
-**Project materials:** [Paper (openreview)](https://openreview.net/forum?id=wA8X8awGkg) · Poster *(in preparation)*
+We introduce Mutual Predictability Decomposition (MPD), a new machine learning method that identifies three types of measurements: those that can be predicted from another assessment, those that cannot themselves be predicted but help predict other measurements, and those that do not contribute to predictions between assessments. By working directly with the original measurements, MPD makes these relationships easier to understand and reveals how different assessments complement each other.
+
+We evaluate MPD using simulated data and real-world Alzheimer's disease assessment data. The results show that MPD uncovers meaningful relationships and improves prediction accuracy compared with existing methods. With further clinical validation, MPD could help improve the design of medical assessments, reduce the time and cost of conducting multiple assessments by estimating some results from others, and provide new ways to interpret findings from one assessment through their relationships with another.
+
+**Project materials:** [Paper (openreview)](https://openreview.net/forum?id=wA8X8awGkg) · [Poster (PDF)](presentation/poster.pdf)
 
 ## News
 
@@ -65,7 +69,7 @@ TBD.
 
 - [x] Create the public project repository.
 - [x] Add the MIT license and initial README.
-- [ ] Add the project introduction after manuscript revision.
+- [x] Add the project introduction after manuscript revision.
 - [ ] Link the camera-ready paper and finalize the citation.
 - [ ] Release the core MPD implementation.
 - [ ] Add installation instructions and runnable usage examples.
@@ -77,4 +81,4 @@ TBD.
 
 ## Contact
 
-For questions or updates, please [open an issue](https://github.com/UOW-AMRL/NeurIPS26-MPD/issues) in this repository.
+For questions or updates, please contact us at [Zixi Qin](mailto:zq181@uowmail.edu.au) or [Yuanhao Zhuo](mailto:yz882@uowmail.edu.au), or [open an issue](https://github.com/UOW-AMRL/NeurIPS26-MPD/issues) in this repository.
